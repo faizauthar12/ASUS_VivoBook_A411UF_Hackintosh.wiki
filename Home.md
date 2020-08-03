@@ -9,7 +9,7 @@ first of all you need to set MLB, Serial Number, and UUID. I've been removed it 
 # Post Install
 After finishing the instalation you may need to disable certain stuff that doesn't work on hackintosh.
 
-`sudo pmset autopoweroff 0 '
+`sudo pmset autopoweroff 0 `
 
 `sudo pmset powernap 0 `
 
